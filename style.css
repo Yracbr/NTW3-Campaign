@@ -1,0 +1,49 @@
+body {
+    background: url('parchment-light.jpg');
+    background-size: cover;
+    font-family: "Garamond", serif;
+    color: #2b2b2b;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #0b2e5c;
+    color: gold;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid gold;
+}
+
+nav a {
+    color: gold;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+    background: rgba(255, 255, 240, 0.85);
+    padding: 20px;
+    border: 2px solid #0b2e5c;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+h1, h2 {
+    font-family: "Trajan Pro", serif;
+}
+
+footer {
+    background: #0b2e5c;
+    color: gold;
+    text-align: center;
+    padding: 10px;
+    border-top: 4px solid gold;
+}
